@@ -951,3 +951,8 @@ footer .finale{font-size:11.4vw}
 .self .bill{background:#170f0b url(archer-portrait.webp) center 22%/cover}
 .self .bill:before{display:none}
 .self .cornerAP{position:absolute;top:4cqw;left:3.5cqw;width:24%;height:auto;z-index:3;pointer-events:none}
+
+.adStrip{display:flex;position:relative;overflow:hidden;align-items:center;justify-content:space-around;height:clamp(132px,19vw,310px);background:linear-gradient(#0b0907aa,#0b0907aa),url(paste.webp) center/cover}
+.adStrip span{position:relative;z-index:1;background:var(--wheat);color:var(--coal);clip-path:var(--tear);transform:rotate(-4deg);font:1000 6vw/.98 Impact,Arial,sans-serif;text-transform:uppercase;padding:.25em;letter-spacing:-.055em}
+.adStrip:hover span{background:var(--highlight)}.adStrip div{display:flex;align-items:center}.adStrip img{width:15vw;transform:rotate(-9deg);box-shadow:0 0 18px #0009}.adStrip img:nth-child(2){transform:rotate(7deg);z-index:1}.adStrip img:last-child{transform:rotate(-4deg)}
+@media(max-width:375px){.opening header nav a[href="#experience"]{display:none}}@media(max-width:620px){.adStrip img{width:24vw;margin-left:-8vw}.adStrip span{font-size:7vw}}
