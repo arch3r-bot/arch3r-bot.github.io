@@ -955,13 +955,15 @@ footer .finale{font-size:11.4vw}
 .adStrip{display:flex;position:relative;overflow:hidden;align-items:center;justify-content:space-around;height:clamp(132px,19vw,310px);background:linear-gradient(#0b0907aa,#0b0907aa),url(paste.webp) center/cover}
 .adStrip span{position:relative;z-index:1;background:var(--wheat);color:var(--coal);clip-path:var(--tear);transform:rotate(-4deg);font:1000 6vw/.98 Impact,Arial,sans-serif;text-transform:uppercase;padding:.25em;letter-spacing:-.055em}
 .adStrip:hover span{background:var(--highlight)}.adStrip div{display:flex;align-items:center}.adStrip img{width:15vw;transform:rotate(-9deg);box-shadow:0 0 18px #0009}.adStrip img:nth-child(2){transform:rotate(7deg);z-index:1}.adStrip img:last-child{transform:rotate(-4deg)}
-@media(max-width:375px){.opening header nav a[href="#experience"]{display:none}}@media(max-width:620px){.adStrip img{width:24vw;margin-left:-8vw}.adStrip span{font-size:7vw}}
+@media(max-width:480px){.opening header nav a[href="#experience"]{display:none}}@media(max-width:620px){.adStrip img{width:24vw;margin-left:-8vw}.adStrip span{font-size:7vw}}
 
 /* The Archery Range entry */
 .rangeCard{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:3vw;align-items:center;margin:1vw 0 3.4vw;padding:clamp(20px,2.6vw,48px);background:#17110d var(--wear) center/cover;color:var(--paper);text-decoration:none;border-left:7px solid #c6371c;box-shadow:3px 4px #b02c16;transform:rotate(.4deg);scroll-margin-top:80px;overflow:hidden}
 .rangeCard span{font:700 14px/1.35 var(--mono);text-transform:uppercase;color:var(--highlight)}
 .book .rangeCard h3{font:400 clamp(32px,4.1vw,76px)/1 Impact,'Arial Black',Arial,sans-serif;text-transform:uppercase;letter-spacing:.006em;margin:10px 0 14px}
-.rangeCard b{display:inline-flex;margin-top:16px;align-items:center;min-height:44px;padding:10px 15px;background:var(--highlight);color:#120e09;clip-path:var(--tear);font:700 14px/1.15 var(--mono);text-transform:uppercase}
+.rangeCard b{display:inline-flex;margin-top:22px;align-items:center;justify-content:center;min-height:68px;padding:16px 34px;background:var(--highlight);color:#120e09;clip-path:var(--tear);font:700 clamp(18px,1.6vw,26px)/1.15 var(--mono);text-transform:uppercase;transform:rotate(-1.5deg)}
 .rangeCard:hover b{background:#fa442b}
-.rangeAds{display:flex;justify-content:center}.rangeAds img{width:38%;height:auto;transform:rotate(-6deg);box-shadow:0 0 18px #0009}.rangeAds img+img{margin-left:-6%;transform:rotate(3deg)}.rangeAds img:last-child{transform:rotate(8deg)}
-@media(max-width:760px){.rangeCard{grid-template-columns:1fr;gap:26px;margin:6px 0 26px}}
+.rangeAds{display:flex;justify-content:center}.rangeAds img{width:38%;max-width:320px;object-fit:contain;height:auto;transform:rotate(-6deg);box-shadow:0 0 18px #0009}.rangeAds img+img{margin-left:-6%;transform:rotate(3deg)}.rangeAds img:last-child{transform:rotate(8deg)}
+.quick .rangeNav{display:flex;align-items:center}
+@media(max-width:900px){.rangeNav .long{display:none}}
+@media(max-width:760px){.rangeCard b{width:100%;padding-inline:12px;white-space:nowrap}.rangeCard{grid-template-columns:1fr;gap:26px;margin:6px 0 26px}}
