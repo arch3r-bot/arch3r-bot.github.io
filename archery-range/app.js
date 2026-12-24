@@ -63,6 +63,7 @@
   function tick(now) { if (!playing) return; if (!document.hidden) left -= Math.min(.25, (now - last) / 1000); last = now;
     if (left <= 0) { if (at === SCENES.length - 1) { left = 0; return stop(); } show(at + 1); } osd(); requestAnimationFrame(tick); }
   $('play').onclick = () => { if (playing) return stop(); if (at === SCENES.length - 1 && left <= 0) show(0); playing = true; last = performance.now(); osd(); requestAnimationFrame(tick); };
+  $('watch').onclick = () => { $('replay').scrollIntoView(); $('play').focus({ preventScroll: true }); if (!playing) $('play').click(); };
   const go = i => { stop(); show(i, true); };
   $('back').onclick = () => go(at - 1); $('next').onclick = () => go(at + 1);
   $('chapters').append(...SCENES.map((s, i) => el('li', {}, el('button', { onclick: () => go(i), title: s[0] }, el('span', { textContent: s[0] })))));

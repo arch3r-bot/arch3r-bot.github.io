@@ -91,7 +91,7 @@ function follow(){
  let i=0;
  while(i<4 && (scrollY+1>=stops[i+1]||p>=.99999))i++;
  const title=i===1?('Work '+String(active+1).padStart(2,'0')+' / 06'):sections[i];
- all('.quick a').forEach((a,n)=>{if(n===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
+ all('.quick a[href^="#"]').forEach((a,n)=>{if(n===i)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')});
  meter.style.setProperty('--step',p*100+'%');
  meter.setAttribute('aria-valuenow',Math.round(p*100));
  meter.setAttribute('aria-valuetext',title+', '+Math.round(100*p)+' percent');
